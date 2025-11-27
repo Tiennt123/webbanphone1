@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Admin - Thêm sản phẩm</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        form { max-width: 600px; }
+        label { display:block; margin-top:10px }
+        input, textarea { width:100%; padding:8px }
+        button { margin-top:12px; padding:10px 16px }
+        .msg { margin-top:12px }
+    </style>
+</head>
+<body>
+    <h2>Thêm sản phẩm (Admin)</h2>
+    <form id="addProductForm">
+        <label>Tên sản phẩm<input name="name" required></label>
+        <label>Hãng (company)<input name="company"></label>
+        <label>Giá (price)<input name="price"></label>
+        <label>Mã sản phẩm (masp)<input name="masp"></label>
+        <label>Ảnh URL (img)<input name="img"></label>
+        <label>Chi tiết (JSON) <textarea name="detail" placeholder='{"screen":"","cpu":"","ram":""}'></textarea></label>
+        <button type="submit">Thêm sản phẩm</button>
+    </form>
+    <div class="msg" id="msg"></div>
+
+    <script src="add_product.js"></script>
+</body>
+</html>
